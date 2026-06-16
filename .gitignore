@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode
+DerivedData/
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-aside
+
+# App packaging / crash reports
+*.dSYM/
+*.ipa
+*.xcarchive
+*.crash
+
+# Editor / local environment
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
+.env.*
+!.env.example
